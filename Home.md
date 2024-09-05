@@ -1,12 +1,25 @@
-# Como fazer "olá mundo" em Kotlin
-
-Vamos dar o primeiro passo nos estudos de Kotlin imprimindo o Hello, world na tela. Para isso acesse o [Replit](https://replit.com/~), que executa os códigos escritos em Kotlin diretamente do navegador.
-
-Ao acessá-lo, teremos o código que imprime o Hello, world! escrito:
-`fun main() {`
-    `println("Hello, world!")`
-`}`
-Ao clicar no botão executar, teremos a frase como retorno:
-
-**Hello, world!**
-
+Como fazer um "olá mundo" em Java:
+No seu navegador pesquise por "Replit";
+Entre no site, e caso não tiver uma conta, crie uma usando a sua do Github;
+Ao criar a conta, você deverá criar um template, pesquisando por "replit/Java";
+Após criar a página, pesquise por "W3Schools" e cole esse código na sua página:
+public class Main { public static void main(String[] args) { System.out.println("olá mundo"); } }
+Depois clique no botão "Run" e a frase "olá mundo" aparecerá no seu console.
+Como fazer um "olá mundo" em Kotlin:
+Faça os dois primeiros passos do tutorial acima;
+Agora você deverá criar um template, para isso pesquise por "replit/Kotlin";
+Após criar a página, pesquise por "W3Schools" e cole esse código na sua página:
+fun main() {
+  println("Olá mundo")
+}
+Se preferir, pode colocar um comentário no seu código, é só usar // e escrever o que quiser. Caso queria escrever multicomentários use: /* */. É importante ressaltar que esses comentários não aparecerão no seu console.
+Operação Matemática
+Para criar uma operação de adição no seu código, é só colocar + entre os números, como no exemplo abaixo:
+print(5+6)
+Para criar uma operação de multiplicação no seu código, é só colocar * entre os números, dessa maneira:
+print(3*4)
+Variável
+Para criar uma variável do tipo string, é só seguir esse exemplo:
+var frase="Uma frase do tipo string"
+println(frase)
+Lembre-se de sempre clicar em "Run" em cada etapa para testar se seu código está funcionando.
