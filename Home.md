@@ -32,3 +32,7 @@
 `println(frase)`
 
 * Lembre-se de sempre clicar em "**Run**" em cada etapa para testar se seu código está funcionando.
+
+# Como criar variáveis no Koplin
+
+Em seu navegador, pesquise por "replit.com"; Entre em sua conta e se preferir, crie um template ou use o seu template anterior; Agora pesquise por "W3school Koplin;
