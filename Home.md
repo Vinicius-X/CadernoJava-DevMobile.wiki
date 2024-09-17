@@ -46,12 +46,12 @@
 `var nome: String = readLine()!!`
 `println(nome)`
 `println("Qual a sua idade?")`
-> `var idade: String = readLine()!!`
-> `var idadeint: Int = 0`
-> `idadeint = idade.toInt()`
-> `println("Sua idade é:")`
-> `println(idade)`
->    
-> `}`
+`var idade: String = readLine()!!`
+`var idadeint: Int = 0`
+`idadeint = idade.toInt()`
+`println("Sua idade é:")`
+`println(idade)`
+    
+`}`
 
 Clique no botão "Run" para executar o código. Agora você poderá interagir com o programa.
