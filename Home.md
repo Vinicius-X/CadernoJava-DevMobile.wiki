@@ -40,15 +40,15 @@
 * Se estiver usando um template anterior, substitua o código existente por esse abaixo. Caso tenha criado um template novo, cole esse código:
 
 `fun main() {`
-  `println("Olá, qual é seu nome?") (br)`
-  `var nome: String = readLine()!! (br)`
-  `println("Seja bem Vindo") (br)`
-  `println(nome) (br)`
-  `println("Qual a sua idade?") (br)`
-  `var idade: String = readLine()!! (br)`
-  `var idadeint: Int = 0 (br)`
-  `idadeint = idade.toInt() (br)`
-  `println("Sua idade é:") (br)`
-  `println(idade) (br)`
+  `println("Olá, qual é seu nome?")`
+  `var nome: String = readLine()!!`
+  `println("Seja bem Vindo")`
+  `println(nome)`
+  `println("Qual a sua idade?")`
+  `var idade: String = readLine()!!`
+  `var idadeint: Int = 0`
+  `idadeint = idade.toInt()`
+  `println("Sua idade é:")`
+  `println(idade)`
   
 `}`
