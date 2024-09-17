@@ -1,3 +1,5 @@
+
+***
 # Como fazer um "olá mundo" em Java:
 
 * No seu navegador pesquise por "**Replit**";
@@ -39,11 +41,11 @@
 * Entre em sua conta e se preferir, crie um template ou use o seu template anterior;
 * Se estiver usando um template anterior, substitua o código existente por esse abaixo. Caso tenha criado um template novo, cole esse código:
 
-> `fun main() {`
-> `println("Olá, qual é seu nome?")`
-> `var nome: String = readLine()!!`
-> `println(nome)`
-> `println("Qual a sua idade?")`
+`fun main() {`
+`println("Olá, qual é seu nome?")`
+`var nome: String = readLine()!!`
+`println(nome)`
+`println("Qual a sua idade?")`
 > `var idade: String = readLine()!!`
 > `var idadeint: Int = 0`
 > `idadeint = idade.toInt()`
@@ -51,3 +53,5 @@
 > `println(idade)`
 >    
 > `}`
+
+Clique no botão "Run" para executar o código. Agora você poderá interagir com o programa.
